@@ -154,9 +154,6 @@ The application includes several safeguards:
 - Ticket retry protection to avoid duplicate submissions.
 - Safe handling of partial failures and unsupported requests.
 
-## Screenshots and Demo
-
-Add screenshots of the running application to a `screenshots/` folder.
 
 Suggested screenshots:
 
@@ -166,9 +163,7 @@ Suggested screenshots:
 4. Knowledge-base interface
 5. Security and audit interface
 
-Once screenshots are added, display them here using Markdown:
 
-```markdown
 ## Screenshots
 
 ### Dashboard
@@ -185,14 +180,7 @@ Once screenshots are added, display them here using Markdown:
 
 ### Security and Audit
 ![Security](screenshots/security.png)
-```
 
-## Current Limitations
-
-- The application may operate in deterministic fallback mode when a live LLM provider is not configured.
-- The employee selector is a demonstration feature, not production single sign-on.
-- Production deployment requires stronger authentication, authorization, and access controls.
-- The included JSON data is intended for demonstration and evaluation.
 
 ## Future Improvements
 

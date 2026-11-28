@@ -169,11 +169,22 @@ Suggested screenshots:
 Once screenshots are added, display them here using Markdown:
 
 ```markdown
+## Screenshots
+
+### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
+### AI Assistant
 ![AI Assistant](screenshots/assistant.png)
 
-![Ticket Management](screenshots/tickets.png)
+### Ticket Management
+![Tickets](screenshots/tickets.png)
+
+### Knowledge Base
+![Knowledge Base](screenshots/knowledge-base.png)
+
+### Security and Audit
+![Security](screenshots/security.png)
 ```
 
 ## Current Limitations

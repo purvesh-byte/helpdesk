@@ -1,0 +1,11 @@
+{
+  "name": "it-helpdesk-ai-assistant",
+  "version": "1.0.0",
+  "description": "AI Engineering Hands-on Assessment: IT Helpdesk AI Assistant with grounded KB retrieval, code-enforced safety guardrails, idempotent ticketing, and lead review dashboard.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "eval": "node scripts/evaluate.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

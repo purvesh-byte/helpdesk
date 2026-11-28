@@ -1,0 +1,9 @@
+[
+  { "username": "amit.s", "name": "Amit Sharma", "department": "Engineering" },
+  { "username": "neha.r", "name": "Neha Rao", "department": "Finance" },
+  { "username": "rahul.m", "name": "Rahul Mehta", "department": "Sales" },
+  { "username": "sana.k", "name": "Sana Khan", "department": "HR" },
+  { "username": "vikram.p", "name": "Vikram Patel", "department": "Engineering" },
+  { "username": "divya.n", "name": "Divya Nair", "department": "Marketing" },
+  { "username": "arjun.t", "name": "Arjun Verma", "department": "Operations" }
+]

@@ -1,0 +1,21 @@
+{
+  "priorities": ["Low", "Medium", "High", "Critical"],
+  "urgencyLevels": ["Low", "Normal", "High", "Immediate"],
+  "outcomes": [
+    "Answered",
+    "Ticket raised",
+    "Refused",
+    "Existing ticket linked",
+    "Answered + Partial refusal"
+  ],
+  "rateLimit": {
+    "windowMs": 3600000,
+    "maxRequestsPerUser": 20,
+    "maxCostUsdPerUser": 0.5
+  },
+  "ticketRetry": {
+    "maxAttempts": 3,
+    "timeoutMs": 1200,
+    "backoffMs": 150
+  }
+}

@@ -1,0 +1,7 @@
+.env
+.env.*
+node_modules/
+data/runtime_state.json
+data/helpdesk.db
+data/helpdesk.db-*
+*.log
